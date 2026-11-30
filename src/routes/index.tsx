@@ -45,6 +45,44 @@ const GALERIA = [
   { src: "img/esterilizacao.webp", alt: "Bancada de inox e autoclaves na área de esterilização", legenda: "Esterilização" },
 ];
 
+const EQUIPAMENTOS = [
+  {
+    src: "img/tec-scanner-intraoral.webp",
+    alt: "Dentista usando o scanner intraoral, com a imagem 3D dos dentes no notebook",
+    legenda: "Scanner intraoral",
+    linha: "Moldagem digital, sem massa",
+    texto: "Um scanner registra os dentes em 3D e mostra a imagem na tela na hora. Dispensa a massa de moldagem e deixa o planejamento mais preciso.",
+  },
+  {
+    src: "img/tec-ultrassom-piezo.webp",
+    alt: "Aparelho de ultrassom piezoelétrico com tela touch e caneta na mão do dentista",
+    legenda: "Ultrassom piezoelétrico",
+    linha: "Precisão com delicadeza",
+    texto: "Vibração de alta precisão usada na limpeza da gengiva, em tratamentos de canal e em pequenas cirurgias, preservando os tecidos ao redor.",
+  },
+  {
+    src: "img/tec-centrifuga-prf.webp",
+    alt: "Centrífuga aberta recebendo um tubo de coleta para preparo de PRF",
+    legenda: "Centrífuga para PRF",
+    linha: "Recurso do próprio paciente",
+    texto: "Processa uma pequena amostra de sangue do próprio paciente para obter a fibrina rica em plaquetas (PRF), usada como auxiliar na cicatrização após cirurgias e implantes.",
+  },
+  {
+    src: "img/tec-laser-terapeutico.webp",
+    alt: "Laser terapêutico rosa com a ponteira acesa",
+    legenda: "Laser terapêutico",
+    linha: "Apoio no conforto e na recuperação",
+    texto: "Luz de baixa potência usada como apoio para reduzir dor e inflamação e ajudar na cicatrização.",
+  },
+  {
+    src: "img/tec-laser-cluster.webp",
+    alt: "Laser em cluster na mão do dentista, com a luz acesa",
+    legenda: "Laser em cluster",
+    linha: "Aplicação em áreas maiores",
+    texto: "Aplica a luz em uma área maior de uma só vez, útil em dores musculares, na articulação da mandíbula (ATM) e após procedimentos.",
+  },
+];
+
 const EQUIPE_CORPO = [
   {
     src: "img/avatar-dr-mario.jpg",
@@ -76,7 +114,7 @@ function Index() {
   const [aberto, setAberto] = useState(false);
   const [rolou, setRolou] = useState(false);
   const [ativo, setAtivo] = useState<string | null>(null);
-  const [foto, setFoto] = useState<number | null>(null);
+  const [foto, setFoto] = useState<{ src: string; alt: string; legenda: string } | null>(null);
   const [copiado, setCopiado] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -133,7 +171,7 @@ function Index() {
     timer.current = setTimeout(() => setCopiado(false), 1800);
   };
 
-  const fotoAtual = foto !== null ? GALERIA[foto] : null;
+  const fotoAtual = foto;
 
   return (
     <>
@@ -360,11 +398,28 @@ function Index() {
           <div className="wrap">
             <div className="cabeca">
               <Rotulo>Tecnologia</Rotulo>
-              <h2>Equipamentos modernos a serviço do seu tratamento.</h2>
+              <h2>Tecnologia de ponta a serviço do seu tratamento.</h2>
               <p>
                 Equipamentos modernos de diagnóstico e tratamento, para mais precisão e conforto
                 em cada etapa.
               </p>
+            </div>
+            <div className="equipamentos">
+              {EQUIPAMENTOS.map((equipamento) => (
+                <article className="equipamento" key={equipamento.src}>
+                  <button
+                    className="equipamento-foto"
+                    type="button"
+                    aria-label={`Ampliar foto: ${equipamento.legenda}`}
+                    onClick={() => setFoto(equipamento)}
+                  >
+                    <img src={equipamento.src} alt={equipamento.alt} loading="lazy" />
+                  </button>
+                  <h3>{equipamento.legenda}</h3>
+                  <span className="simples">{equipamento.linha}</span>
+                  <p>{equipamento.texto}</p>
+                </article>
+              ))}
             </div>
           </div>
         </section>
@@ -456,8 +511,8 @@ function Index() {
               <p>Recepção ampla, consultórios bem iluminados e área de esterilização própria.</p>
             </div>
             <div className="galeria">
-              {GALERIA.map((g, i) => (
-                <button key={g.src} type="button" onClick={() => setFoto(i)}>
+              {GALERIA.map((g) => (
+                <button key={g.src} type="button" onClick={() => setFoto(g)}>
                   <img src={g.src} alt={g.alt} loading="lazy" />
                   <span>{g.legenda}</span>
                 </button>
