@@ -307,7 +307,7 @@ function Index() {
           <div className="wrap">
             <figure className="retratos">
               <div className="retrato">
-                <img src="img/dra-tania-retrato.jpg" alt="Dra. Tânia Medrano" />
+                <img src="img/dra-tania-retrato-v2.jpg" alt="Dra. Tânia Medrano" />
                 <figcaption>Dra. Tânia Medrano, fundadora da Clean Dent.</figcaption>
               </div>
               <div className="retrato">
@@ -466,7 +466,7 @@ function Index() {
             </div>
             <div className="fundadores">
               <article className="dentista">
-                <img className="avatar" src="img/avatar-dra-tania.jpg" alt="Dra. Tânia Medrano" />
+                <img className="avatar" src="img/avatar-dra-tania-v2.jpg" alt="Dra. Tânia Medrano" />
                 <div>
                   <h3>Dra. Tânia Medrano</h3>
                   <p className="funcao">Fundadora</p>
@@ -479,7 +479,7 @@ function Index() {
                 </div>
               </article>
               <article className="dentista">
-                <img className="avatar" src="img/avatar-dr-taka.webp" alt="Dr. Takayuki Oizumi" />
+                <img className="avatar" src="img/avatar-dr-taka-v2.webp" alt="Dr. Takayuki Oizumi" />
                 <div>
                   <h3>Dr. Takayuki Oizumi</h3>
                   <p className="funcao">Fundador e responsável técnico</p>
