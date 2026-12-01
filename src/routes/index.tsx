@@ -54,6 +54,13 @@ const EQUIPAMENTOS = [
     texto: "Um scanner registra os dentes em 3D e mostra a imagem na tela na hora. Dispensa a massa de moldagem e deixa o planejamento mais preciso.",
   },
   {
+    src: "img/tec-camera-intraoral.webp",
+    alt: "Monitor no consultório mostrando os dentes da paciente ampliados pela câmera intraoral",
+    legenda: "Câmera intraoral",
+    linha: "Você vê o que o dentista vê",
+    texto: "Uma pequena câmera mostra seus dentes ampliados no monitor durante a consulta. Fica mais fácil entender o diagnóstico e acompanhar cada etapa do tratamento.",
+  },
+  {
     src: "img/tec-ultrassom-piezo.webp",
     alt: "Aparelho de ultrassom piezoelétrico com tela touch e caneta na mão do dentista",
     legenda: "Ultrassom piezoelétrico",
