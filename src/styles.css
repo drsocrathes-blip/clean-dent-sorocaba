@@ -158,6 +158,8 @@ img.avatar{object-position:50% 22%}
 .rodape h4{font:700 12px var(--f-texto);letter-spacing:.14em;text-transform:uppercase;color:var(--creme);margin:0 0 12px}
 .rodape a{color:var(--texto-claro)}
 .rodape a:hover{color:var(--creme)}
+.rodape .legal a{color:inherit;text-decoration:none}
+.rodape .legal a:hover{text-decoration:underline}
 .rodape .legal{margin-top:48px;padding-top:24px;border-top:1px solid #344039;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:13px;color:#8f9a96}
 @media (max-width:760px){.rodape .grade{grid-template-columns:1fr}}
 .flutuante{position:fixed;right:20px;bottom:20px;z-index:70;width:56px;height:56px;border-radius:50%;background:var(--turquesa-prof);display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(29,36,34,.5)}

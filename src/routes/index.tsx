@@ -620,7 +620,12 @@ function Index() {
           </div>
           <div className="legal">
             <span>Clean Dent® · Responsável técnico: Dr. Takayuki Oizumi, CRO-SP 23827</span>
-            <span>Site desenvolvido por NEXO.MEDIA</span>
+            <span>
+              Site desenvolvido por{" "}
+              <a href="https://nexopontomedia.com.br/" {...NOVA_ABA}>
+                NEXO.MEDIA
+              </a>
+            </span>
           </div>
         </div>
       </footer>
