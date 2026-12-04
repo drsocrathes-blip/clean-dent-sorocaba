@@ -106,7 +106,7 @@ const EQUIPE_CORPO = [
     cro: "CRO-SP 104948",
   },
   {
-    src: "img/avatar-dr-jose-augusto.jpg",
+    src: "img/avatar-dr-jose-augusto-v2.jpg",
     alt: "Dr. José Augusto Sobral",
     nome: "Dr. José Augusto Sobral",
     funcao: "Prótese dentária",
