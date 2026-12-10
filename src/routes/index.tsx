@@ -1,10 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { Rotulo, Simbolo } from "@/components/Simbolo";
+import { CuidadoCard } from "@/components/CuidadoCard";
+import { ANO_FUNDACAO, CUIDADOS, OUTROS_CUIDADOS } from "@/lib/clinic-content";
 
 const TITULO = "Clean Dent Odontologia";
 const DESCRICAO =
-  "Clínica odontológica em Sorocaba desde 1998. Humanodontia: dentística, periodontia, ortodontia e implantodontia. Agende sua avaliação pelo WhatsApp.";
+  `Clínica odontológica em Sorocaba desde ${ANO_FUNDACAO}. Humanodontia: dentística, periodontia, ortodontia e implantodontia. Agende sua avaliação pelo WhatsApp.`;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -29,7 +31,7 @@ const NOVA_ABA = { target: "_blank", rel: "noopener noreferrer" } as const;
 const MENU = [
   { id: "humanodontia", rotulo: "Humanodontia" },
   { id: "clinica", rotulo: "A clínica" },
-  { id: "tratamentos", rotulo: "Tratamentos" },
+  { id: "tratamentos", rotulo: "Nossos cuidados" },
   { id: "tecnologia", rotulo: "Tecnologia" },
   { id: "equipe", rotulo: "Equipe" },
   { id: "estrutura", rotulo: "Estrutura" },
@@ -223,31 +225,26 @@ function Index() {
       <main id="inicio">
         <section className="hero">
           <div className="wrap">
-            <Simbolo className="hero-simbolo" size={44} />
-            <span className="rotulo">Clínica odontológica em Sorocaba · desde 1998</span>
-            <h1>
-              Aqui você é atendido como <em>pessoa</em>, não só como um paciente.
-            </h1>
-            <p className="lead">
-              Tecnologia avançada, atendimento próximo e explicações claras, com tratamentos
-              pensados para durar. É assim que a Clean Dent cuida de famílias de Sorocaba há mais
-              de 25 anos.
-            </p>
-            <div className="acoes">
-              <a className="btn btn-primario" href={WA} {...NOVA_ABA}>
-                Agendar avaliação pelo WhatsApp
-              </a>
-              <a className="btn btn-linha" href="#tratamentos">
-                Ver tratamentos
-              </a>
+            <div className="hero-texto">
+              <Simbolo className="hero-simbolo" size={44} />
+              <span className="rotulo">Atendimento odontológico em Sorocaba · desde {ANO_FUNDACAO}</span>
+              <h1>Aqui você é atendido como <em>pessoa</em>, não só como um paciente.</h1>
+              <p className="lead">
+                Tecnologia avançada, atendimento próximo e explicações claras, com tratamentos pensados para durar. É assim que a Clean Dent cuida de famílias em Sorocaba há mais de 40 anos.
+              </p>
+              <div className="acoes">
+                <a className="btn btn-primario" href={WA} {...NOVA_ABA}>Agendar avaliação pelo WhatsApp</a>
+                <a className="btn btn-linha" href="#tratamentos">Ver tratamentos</a>
+              </div>
             </div>
+            <img className="hero-foto" src="img/hero-familia.webp" alt="Família sorrindo junta" width={1200} height={900} fetchPriority="high" />
           </div>
         </section>
 
         <div className="fatos">
           <div className="wrap">
             <div className="fato">
-              <strong>Desde 1998</strong>
+              <strong>Desde {ANO_FUNDACAO}</strong>
               <span>cuidando de sorrisos</span>
             </div>
             <div className="fato">
@@ -269,16 +266,19 @@ function Index() {
             <Simbolo variante="branco" className="marca-dagua" />
           <div className="wrap">
             <Rotulo variante="branco">Humanodontia</Rotulo>
-            <h2>
-              Cuidar da saúde bucal com a mesma atenção que se dá a uma <em>pessoa</em>, não só a
-              um dente.
-            </h2>
+            <figure className="citacao citacao-principal">
+              <blockquote>“Humanodontia não é tendência. É uma realidade urgente.”</blockquote>
+              <figcaption>— Dr. Paulo Vinícius Soares (PV)</figcaption>
+            </figure>
+            <figure className="citacao">
+              <blockquote>“Humanodontia: muito além das técnicas e da tecnologia, cuida, trata e acolhe o ser humano.”</blockquote>
+              <figcaption>— Dra. Tânia Medrano Rotta, no livro <cite>Humanodontia – O poder da comunicação da odontologia</cite></figcaption>
+            </figure>
             <div className="pilares">
               <div className="pilar">
                 <h3>Experiência</h3>
                 <p>
-                  Fundadores formados pela USP-Bauru, com pós-graduação e mais de 25 anos de
-                  clínica em Sorocaba.
+                  Fundadores formados pela USP-Bauru, com pós-graduação e mais de 40 anos de clínica.
                 </p>
               </div>
               <div className="pilar">
@@ -319,15 +319,12 @@ function Index() {
             </figure>
             <div className="texto">
               <Rotulo>A clínica</Rotulo>
-              <h2>Uma clínica que conhece cada paciente pelo nome.</h2>
+              <h2>Uma clínica que conhece você pelo nome.</h2>
               <p>
-                A Clean Dent nasceu em 1998 da ideia que hoje a gente chama de{" "}
-                <strong>humanodontia</strong>: olhar para quem está na cadeira antes de olhar para
-                o dente. Mais de duas décadas depois, muitos pacientes trazem os filhos e os netos.
+                Desde {ANO_FUNDACAO}, a Clean Dent cultiva um jeito de cuidar que a Dra. Tânia Medrano Rotta reuniu no livro <strong>Humanodontia</strong> e que toda a nossa equipe pratica. O cuidado começa pela escuta, para entender você e como sua rotina e sua saúde se relacionam com a saúde da sua boca.
               </p>
               <p>
-                Cada etapa é explicada antes de começar, sem pressa e sem termos difíceis. Assim
-                você entende o que está sendo feito e decide com tranquilidade.
+                Explicamos cada etapa com clareza para que você possa conversar sobre suas dúvidas e decidir com tranquilidade. Ao longo dos anos, muitos pacientes trouxeram os filhos e, mais tarde, os netos.
               </p>
             </div>
           </div>
@@ -336,60 +333,20 @@ function Index() {
         <section className="secao tratamentos" id="tratamentos">
           <div className="wrap">
             <div className="cabeca">
-              <Rotulo>Tratamentos</Rotulo>
-              <h2>O que a gente faz.</h2>
+              <Rotulo>Nossos cuidados</Rotulo>
+              <h2>Como podemos cuidar de você.</h2>
               <p>
                 Todo tratamento começa com uma avaliação presencial, para indicar o que faz
                 sentido para você.
               </p>
             </div>
             <div className="lista-trat">
-              <article className="trat">
-                <h3>Dentística</h3>
-                <span className="simples">Restaurações e recuperação dos dentes</span>
-                <p>
-                  Trata cáries, dentes quebrados ou desgastados, devolvendo forma, cor e função.
-                </p>
-              </article>
-              <article className="trat">
-                <h3>Periodontia</h3>
-                <span className="simples">Saúde da gengiva</span>
-                <p>
-                  Cuida da gengiva e do osso que sustentam os dentes. Gengiva que sangra ao escovar
-                  merece uma avaliação.
-                </p>
-              </article>
-              <article className="trat">
-                <h3>Ortodontia</h3>
-                <span className="simples">Alinhamento dos dentes e da mordida</span>
-                <p>
-                  Corrige dentes tortos e o encaixe da mordida, o que ajuda na mastigação e na
-                  limpeza.
-                </p>
-              </article>
-              <article className="trat">
-                <h3>Implantodontia</h3>
-                <span className="simples">Reposição de dentes perdidos</span>
-                <p>
-                  O implante substitui a raiz do dente perdido e recebe uma coroa por cima.
-                  Indicado após avaliação com exames.
-                </p>
-              </article>
+              {CUIDADOS.map((cuidado) => <CuidadoCard key={cuidado.id} cuidado={cuidado} />)}
             </div>
             <div className="outros">
               <Rotulo as="h3">Outros serviços</Rotulo>
               <div className="lista-trat lista-outros">
-                {[
-                  ["Odontologia do estilo de vida", "Saúde bucal ligada à rotina", "Olha para a boca junto com os hábitos do dia a dia, como alimentação, sono e estresse, para prevenir problemas e manter os resultados."],
-                  ["Laudos odontológicos", "Documentos técnicos", "Laudos e pareceres sobre a saúde bucal do paciente, para fins clínicos, trabalhistas, de seguro ou judiciais."],
-                  ["Canabidiol na odontologia", "Prescrição com acompanhamento", "Avaliação e prescrição de canabidiol quando houver indicação clínica, com acompanhamento do dentista e conforme as normas da Anvisa."],
-                ].map(([t, l, p]) => (
-                  <article className="trat" key={t}>
-                    <h3>{t}</h3>
-                    <span className="simples">{l}</span>
-                    <p>{p}</p>
-                  </article>
-                ))}
+                {OUTROS_CUIDADOS.map((cuidado) => <CuidadoCard key={cuidado.id} cuidado={cuidado} />)}
               </div>
             </div>
             <p className="trat-nota">
@@ -597,7 +554,7 @@ function Index() {
           <div className="grade">
             <div>
               <img src="img/logo-negativa.png" alt="Clean Dent®" />
-              <p style={{ marginTop: 18 }}>Humanodontia em Sorocaba desde 1998.</p>
+              <p style={{ marginTop: 18 }}>Humanodontia em Sorocaba desde {ANO_FUNDACAO}.</p>
             </div>
             <div>
               <h4>Visite</h4>

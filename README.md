@@ -24,7 +24,7 @@ REGRAS
 - img/escritorio.webp → https://lh3.googleusercontent.com/d/1m2EMZtGrMR3L2pohJ2pALTno8VkBCCk5=w2000
 - img/sala-conversa.webp → https://lh3.googleusercontent.com/d/1igSiGHLm1y0P9G0N1OLOFX_kjSbjxzwU=w2000
 - img/esterilizacao.webp → https://lh3.googleusercontent.com/d/1gdAlQIXGSBPjQ8GTgrbA3JC6SvLH-UO4=w2000
-6. Idioma: português do Brasil (lang="pt-BR"). Título da página: "Clean Dent Odontologia". Meta description: "Clínica odontológica em Sorocaba desde 1998. Humanodontia: dentística, periodontia, ortodontia e implantodontia. Agende sua avaliação pelo WhatsApp."
+6. Idioma: português do Brasil (lang="pt-BR"). Título da página: "Clean Dent Odontologia". Meta description: "Clínica odontológica em Sorocaba desde 1983. Humanodontia: dentística, periodontia, ortodontia e implantodontia. Agende sua avaliação pelo WhatsApp."
 
 CSS COMPLETO
 
@@ -193,9 +193,9 @@ HTML COMPLETO (WA = https://wa.me/5515997828613?text=Ol%C3%A1!%20Gostaria%20de%2
 
 <main id="inicio">
   <section class="hero"><div class="wrap">
-    <span class="rotulo">Clínica odontológica em Sorocaba · desde 1998</span>
+    <span class="rotulo">Clínica odontológica em Sorocaba · desde 1983</span>
     <h1>Aqui você é atendido como <em>pessoa</em>, não só como um paciente.</h1>
-    <p class="lead">Atendimento próximo, explicações claras e tratamentos pensados para durar. É assim que a Clean Dent cuida de famílias de Sorocaba há mais de 25 anos.</p>
+    <p class="lead">Atendimento próximo, explicações claras e tratamentos pensados para durar. É assim que a Clean Dent cuida de famílias de Sorocaba há mais de 40 anos.</p>
     <div class="acoes">
       <a class="btn btn-primario" href="WA">Agendar avaliação pelo WhatsApp</a>
       <a class="btn btn-linha" href="#tratamentos">Ver tratamentos</a>
@@ -203,7 +203,7 @@ HTML COMPLETO (WA = https://wa.me/5515997828613?text=Ol%C3%A1!%20Gostaria%20de%2
   </div></section>
 
   <div class="fatos"><div class="wrap">
-    <div class="fato"><strong>Desde 1998</strong><span>cuidando de sorrisos</span></div>
+    <div class="fato"><strong>Desde 1983</strong><span>cuidando de sorrisos</span></div>
     <div class="fato"><strong>USP-Bauru</strong><span>formação dos fundadores</span></div>
     <div class="fato"><strong>4 áreas</strong><span>de atendimento</span></div>
     <div class="fato"><strong>Jardim Paulistano</strong><span>Rua Perdizes, 87</span></div>
@@ -215,7 +215,7 @@ HTML COMPLETO (WA = https://wa.me/5515997828613?text=Ol%C3%A1!%20Gostaria%20de%2
     <div class="pilares">
       <div class="pilar"><h3>Acolhimento</h3><p>Cada paciente é recebido e acompanhado de perto, da primeira consulta até depois do tratamento.</p></div>
       <div class="pilar"><h3>Cuidado que dura</h3><p>Procedimentos práticos e eficazes, sem manutenções desnecessárias.</p></div>
-      <div class="pilar"><h3>Experiência</h3><p>Fundadores formados pela USP-Bauru, com mais de 25 anos de clínica em Sorocaba.</p></div>
+      <div class="pilar"><h3>Experiência</h3><p>Fundadores formados pela USP-Bauru, com mais de 40 anos de clínica em Sorocaba.</p></div>
     </div>
   </div></section>
 
@@ -230,7 +230,7 @@ HTML COMPLETO (WA = https://wa.me/5515997828613?text=Ol%C3%A1!%20Gostaria%20de%2
     <div class="texto">
       <span class="rotulo">A clínica</span>
       <h2>Uma clínica que conhece cada paciente pelo nome.</h2>
-      <p>A Clean Dent nasceu em 1998 da ideia que hoje a gente chama de <strong>humanodontia</strong>: olhar para quem está na cadeira antes de olhar para o dente. Mais de duas décadas depois, muitos pacientes trazem os filhos e os netos.</p>
+      <p>A Clean Dent nasceu em 1983 da ideia que hoje a gente chama de <strong>humanodontia</strong>: olhar para quem está na cadeira antes de olhar para o dente. Mais de 40 anos depois, muitos pacientes trazem os filhos e os netos.</p>
       <p>Cada etapa é explicada antes de começar, sem pressa e sem termos difíceis. Assim você entende o que está sendo feito e decide com tranquilidade.</p>
     </div>
   </div></section>
@@ -265,7 +265,7 @@ HTML COMPLETO (WA = https://wa.me/5515997828613?text=Ol%C3%A1!%20Gostaria%20de%2
     <div class="fundadores">
       <article class="dentista">
         <img class="avatar" src="img/avatar-dr-taka.webp" alt="Dr. Takayuki Oizumi">
-        <div><h3>Dr. Takayuki Oizumi</h3><p class="funcao">Fundador e responsável técnico</p><p class="cro">CRO-SP 23827</p><p class="bio">O Dr. Taka fundou a Clean Dent em 1998. Formado pela USP-Bauru, acompanha muitos pacientes desde a primeira consulta na clínica.</p></div>
+        <div><h3>Dr. Takayuki Oizumi</h3><p class="funcao">Fundador e responsável técnico</p><p class="cro">CRO-SP 23827</p><p class="bio">O Dr. Taka fundou a Clean Dent em 1983. Formado pela USP-Bauru, acompanha muitos pacientes desde a primeira consulta na clínica.</p></div>
       </article>
       <article class="dentista">
         <div class="avatar">Foto</div>
@@ -314,7 +314,7 @@ HTML COMPLETO (WA = https://wa.me/5515997828613?text=Ol%C3%A1!%20Gostaria%20de%2
 
 <footer class="rodape"><div class="wrap">
   <div class="grade">
-    <div><img src="img/logo-negativa.png" alt="Clean Dent®"><p style="margin-top:18px">Humanodontia em Sorocaba desde 1998.</p></div>
+    <div><img src="img/logo-negativa.png" alt="Clean Dent®"><p style="margin-top:18px">Humanodontia em Sorocaba desde 1983.</p></div>
     <div><h4>Visite</h4><p>Rua Perdizes, 87<br>Jardim Paulistano, Sorocaba/SP<br>Segunda a sexta, 8h às 12h e 14h às 18h45</p></div>
     <div><h4>Fale com a gente</h4><p>WhatsApp (15) 99782-8613<br><a href="https://www.instagram.com/cleandentodonto/">@cleandentodonto</a></p></div>
   </div>
