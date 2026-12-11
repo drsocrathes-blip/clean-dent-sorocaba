@@ -228,7 +228,7 @@ function Index() {
             <div className="hero-texto">
               <Simbolo className="hero-simbolo" size={44} />
               <span className="rotulo">Atendimento odontológico em Sorocaba · desde {ANO_FUNDACAO}</span>
-              <h1>Aqui você é atendido como <em>pessoa</em>, não só como um paciente.</h1>
+              <h1>Uma clínica que te conhece pelo <em>nome</em>.</h1>
               <p className="lead">
                 Tecnologia avançada, atendimento próximo e explicações claras, com tratamentos pensados para durar. É assim que a Clean Dent cuida de famílias em Sorocaba há mais de 40 anos.
               </p>
@@ -349,7 +349,7 @@ function Index() {
               {CUIDADOS.map((cuidado) => <CuidadoCard key={cuidado.id} cuidado={cuidado} />)}
             </div>
             <div className="outros">
-              <Rotulo as="h3">Outros serviços</Rotulo>
+              <Rotulo as="h3">Outros cuidados</Rotulo>
               <div className="lista-trat lista-outros">
                 {OUTROS_CUIDADOS.map((cuidado) => <CuidadoCard key={cuidado.id} cuidado={cuidado} />)}
               </div>
