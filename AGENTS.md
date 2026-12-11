@@ -14,3 +14,4 @@
 - Styling is the client's original hand-written CSS in `src/styles.css`, loaded without Tailwind preflight, because the design relies on browser default styles; images live in `public/img` and are referenced with relative `img/...` paths.
 - Gallery and equipment photos share a selected-photo object and the existing viewer, so both image collections use the same closing behavior.
 - Clinic care copy lives in a shared data module; care and equipment cards share the same expandable-card hook, so hover, touch and keyboard behavior stays consistent.
+- HeroVideo server-renders its poster and defers the YouTube iframe until hydration and page load; reduced-motion visitors opt in with Play, to avoid hydration mismatches and unwanted autoplay.

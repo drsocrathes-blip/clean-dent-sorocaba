@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Rotulo, Simbolo } from "@/components/Simbolo";
 import { CuidadoCard } from "@/components/CuidadoCard";
 import { EquipamentoCard } from "@/components/EquipamentoCard";
+import { HeroVideo, HERO_VIDEO_CAPA } from "@/components/HeroVideo";
 import { ANO_FUNDACAO, CUIDADOS, OUTROS_CUIDADOS } from "@/lib/clinic-content";
 
 const TITULO = "Clean Dent Odontologia";
@@ -18,6 +19,8 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: DESCRICAO },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: HERO_VIDEO_CAPA },
+      { name: "twitter:image", content: HERO_VIDEO_CAPA },
     ],
   }),
   component: Index,
@@ -238,7 +241,7 @@ function Index() {
                 <a className="btn btn-linha" href="#tratamentos">Ver tratamentos</a>
               </div>
             </div>
-            <img className="hero-foto" src="img/hero-familia-v3.webp" alt="Família sorrindo junta" width={1200} height={900} fetchPriority="high" />
+            <HeroVideo />
           </div>
         </section>
 

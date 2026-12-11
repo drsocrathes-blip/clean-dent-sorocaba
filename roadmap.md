@@ -1,6 +1,5 @@
 # Ajustes atuais
 
-- [x] Trocar o título da seção A clínica.
-- [x] Compartilhar a interação expansível entre cuidados e equipamentos.
-- [x] Testar desktop, toque, visor e alinhamento.
-- [x] Atualizar `hostgator/` e registrar o commit.
+- [x] Consultar a proporção e substituir a foto pelo vídeo com capa inicial.
+- [x] Testar carregamento, movimento reduzido e quatro larguras.
+- [x] Recriar `hostgator/`, conferir o HTML estático e registrar o commit.
