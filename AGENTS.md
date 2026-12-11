@@ -12,6 +12,6 @@
 ## Project rules
 - The site is a single static page in `src/routes/index.tsx`, prerendered at build time (see `vite.config.ts`); no backend, because the build is hosted as plain files on external shared hosting.
 - Styling is the client's original hand-written CSS in `src/styles.css`, loaded without Tailwind preflight, because the design relies on browser default styles; images live in `public/img` and are referenced with relative `img/...` paths.
-- Gallery and equipment photos share a selected-photo object and the existing viewer, so both image collections use the same closing behavior.
+- Equipment photos use a selected-photo object and the existing viewer; keep the viewer and its closing behavior independent of removed page sections.
 - Clinic care copy lives in a shared data module; care and equipment cards share the same expandable-card hook, so hover, touch and keyboard behavior stays consistent.
 - HeroVideo server-renders its poster and defers the YouTube iframe until hydration and page load; reduced-motion visitors opt in with Play, to avoid hydration mismatches and unwanted autoplay.

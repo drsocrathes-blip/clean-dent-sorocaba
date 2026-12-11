@@ -38,17 +38,7 @@ const MENU = [
   { id: "tratamentos", rotulo: "Nossos cuidados" },
   { id: "tecnologia", rotulo: "Tecnologia" },
   { id: "equipe", rotulo: "Equipe" },
-  { id: "estrutura", rotulo: "Estrutura" },
   { id: "contato", rotulo: "Contato" },
-];
-
-const GALERIA = [
-  { src: "img/entrada.webp", alt: "Recepção com poltrona, janela ampla e porta de vidro com o símbolo da Clean Dent", legenda: "Recepção" },
-  { src: "img/consultorio-1.webp", alt: "Consultório com cadeira odontológica azul e monitor", legenda: "Consultório" },
-  { src: "img/consultorio-3.webp", alt: "Consultório com cadeira odontológica bordô e armários", legenda: "Consultório" },
-  { src: "img/escritorio.webp", alt: "Sala com quadro de paisagem e mesa com dois monitores", legenda: "Sala de planejamento" },
-  { src: "img/sala-conversa.webp", alt: "Sala clara com mesa branca e flores", legenda: "Sala de conversa" },
-  { src: "img/esterilizacao.webp", alt: "Bancada de inox e autoclaves na área de esterilização", legenda: "Esterilização" },
 ];
 
 const EQUIPAMENTOS = [
@@ -463,24 +453,6 @@ function Index() {
                     <p className="cro">{d.cro}</p>
                   </div>
                 </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="secao estrutura" id="estrutura">
-          <div className="wrap">
-            <div className="cabeca">
-              <Rotulo>Estrutura</Rotulo>
-              <h2>Um espaço tranquilo, pensado para o seu conforto.</h2>
-              <p>Recepção ampla, consultórios bem iluminados e área de esterilização própria.</p>
-            </div>
-            <div className="galeria">
-              {GALERIA.map((g) => (
-                <button key={g.src} type="button" onClick={() => setFoto(g)}>
-                  <img src={g.src} alt={g.alt} loading="lazy" />
-                  <span>{g.legenda}</span>
-                </button>
               ))}
             </div>
           </div>

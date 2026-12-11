@@ -157,13 +157,6 @@ img.avatar{object-position:50% 22%}
 .dentista .bio-lista{list-style:none;margin:14px 0 0;padding:0;color:#3a4441;font-size:16px;display:flex;flex-direction:column;gap:6px}
 @media (max-width:900px){.fundadores{grid-template-columns:1fr;gap:44px}.corpo{grid-template-columns:1fr 1fr;gap:40px 28px}}
 @media (max-width:560px){.corpo{grid-template-columns:1fr}.avatar{width:88px;height:88px}}
-.estrutura{border-top:1px solid var(--areia)}
-.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
-.galeria button{padding:0;border:0;background:var(--areia);cursor:zoom-in;display:block;min-width:0;text-align:left;color:inherit;font:inherit}
-.galeria img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:opacity .25s}
-.galeria button:hover img{opacity:.88}
-.galeria span{display:block;background:var(--creme);font-size:14px;color:var(--cinza);padding-top:10px}
-@media (max-width:720px){.galeria{grid-template-columns:1fr 1fr;gap:12px}}
 .visor{position:fixed;inset:0;z-index:100;background:rgba(29,36,34,.94);display:grid;place-items:center;padding:24px}
 .visor figure{margin:0}
 .visor img{max-height:80vh;width:auto}
