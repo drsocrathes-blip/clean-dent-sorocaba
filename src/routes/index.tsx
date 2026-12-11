@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { Rotulo, Simbolo } from "@/components/Simbolo";
 import { CuidadoCard } from "@/components/CuidadoCard";
+import { EquipamentoCard } from "@/components/EquipamentoCard";
 import { ANO_FUNDACAO, CUIDADOS, OUTROS_CUIDADOS } from "@/lib/clinic-content";
 
 const TITULO = "Clean Dent Odontologia";
@@ -324,7 +325,7 @@ function Index() {
             </figure>
             <div className="texto">
               <Rotulo>A clínica</Rotulo>
-              <h2>Uma clínica que conhece você pelo nome.</h2>
+              <h2>Desde 1983, cuidando de famílias inteiras.</h2>
               <p>
                 Desde {ANO_FUNDACAO}, a Clean Dent cultiva um jeito de cuidar que a Dra. Tânia Medrano Rotta reuniu no livro <strong>Humanodontia</strong> e que toda a nossa equipe pratica. O cuidado começa pela escuta, para entender você e como sua rotina e sua saúde se relacionam com a saúde da sua boca.
               </p>
@@ -375,19 +376,11 @@ function Index() {
             </div>
             <div className="equipamentos">
               {EQUIPAMENTOS.map((equipamento) => (
-                <article className="equipamento" key={equipamento.src}>
-                  <button
-                    className="equipamento-foto"
-                    type="button"
-                    aria-label={`Ampliar foto: ${equipamento.legenda}`}
-                    onClick={() => setFoto(equipamento)}
-                  >
-                    <img src={equipamento.src} alt={equipamento.alt} loading="lazy" />
-                  </button>
-                  <h3>{equipamento.legenda}</h3>
-                  <span className="simples">{equipamento.linha}</span>
-                  <p>{equipamento.texto}</p>
-                </article>
+                <EquipamentoCard
+                  key={equipamento.src}
+                  equipamento={equipamento}
+                  onAmpliar={() => setFoto(equipamento)}
+                />
               ))}
             </div>
           </div>

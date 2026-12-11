@@ -13,4 +13,4 @@
 - The site is a single static page in `src/routes/index.tsx`, prerendered at build time (see `vite.config.ts`); no backend, because the build is hosted as plain files on external shared hosting.
 - Styling is the client's original hand-written CSS in `src/styles.css`, loaded without Tailwind preflight, because the design relies on browser default styles; images live in `public/img` and are referenced with relative `img/...` paths.
 - Gallery and equipment photos share a selected-photo object and the existing viewer, so both image collections use the same closing behavior.
-- Clinic care copy lives in a shared data module and uses independent expandable cards, so content can change without duplicating interaction logic.
+- Clinic care copy lives in a shared data module; care and equipment cards share the same expandable-card hook, so hover, touch and keyboard behavior stays consistent.
