@@ -266,13 +266,13 @@ function Index() {
             <Simbolo variante="branco" className="marca-dagua" />
           <div className="wrap">
             <Rotulo variante="branco">Humanodontia</Rotulo>
-            <div className="humanodontia-conteudo">
-            <div className="humanodontia-citacoes">
-            <figure className="citacao citacao-principal">
+            <figure className="citacao-rotulo">
               <blockquote>“Humanodontia não é tendência. É uma realidade urgente.”</blockquote>
               <figcaption>— Dr. Paulo Vinícius Soares (PV)</figcaption>
             </figure>
-            <figure className="citacao">
+            <div className="humanodontia-conteudo">
+            <div className="humanodontia-citacoes">
+            <figure className="citacao citacao-principal">
               <blockquote>“Humanodontia: muito além das técnicas e da tecnologia, cuida, trata e acolhe o ser humano.”</blockquote>
               <figcaption>— Dra. Tânia Medrano Rotta Oizumi, no livro <cite>Humanodontia – O poder da comunicação da odontologia</cite></figcaption>
             </figure>
