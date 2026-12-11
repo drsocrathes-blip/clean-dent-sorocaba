@@ -269,7 +269,7 @@ function Index() {
             <Rotulo variante="branco">Humanodontia</Rotulo>
             <figure className="citacao-rotulo">
               <blockquote>“Humanodontia não é tendência. É uma realidade urgente.”</blockquote>
-              <figcaption>— Dr. Paulo Vinícius Soares (PV)</figcaption>
+              <figcaption>— PV</figcaption>
             </figure>
             <div className="humanodontia-conteudo">
             <div className="humanodontia-citacoes">
