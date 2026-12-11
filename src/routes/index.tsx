@@ -237,7 +237,7 @@ function Index() {
                 <a className="btn btn-linha" href="#tratamentos">Ver tratamentos</a>
               </div>
             </div>
-            <img className="hero-foto" src="img/hero-familia-v2.webp" alt="Família sorrindo junta" width={1200} height={900} fetchPriority="high" />
+            <img className="hero-foto" src="img/hero-familia-v3.webp" alt="Família sorrindo junta" width={1200} height={900} fetchPriority="high" />
           </div>
         </section>
 
