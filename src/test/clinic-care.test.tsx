@@ -12,7 +12,9 @@ describe("Clinic rules", () => {
 
   it("allows multiple care cards to stay open independently", () => {
     const cuidados = [...CUIDADOS, ...OUTROS_CUIDADOS];
-    expect(cuidados).toHaveLength(7);
+    expect(CUIDADOS).toHaveLength(5);
+    expect(OUTROS_CUIDADOS).toHaveLength(3);
+    expect(cuidados).toHaveLength(8);
     render(<>{cuidados.map((cuidado) => <CuidadoCard key={cuidado.id} cuidado={cuidado} />)}</>);
     const controles = screen.getAllByRole("button");
     const primeiro = controles[0];

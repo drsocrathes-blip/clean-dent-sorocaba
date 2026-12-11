@@ -237,7 +237,7 @@ function Index() {
                 <a className="btn btn-linha" href="#tratamentos">Ver tratamentos</a>
               </div>
             </div>
-            <img className="hero-foto" src="img/hero-familia.webp" alt="Família sorrindo junta" width={1200} height={900} fetchPriority="high" />
+            <img className="hero-foto" src="img/hero-familia-v2.webp" alt="Família sorrindo junta" width={1200} height={900} fetchPriority="high" />
           </div>
         </section>
 
@@ -266,14 +266,19 @@ function Index() {
             <Simbolo variante="branco" className="marca-dagua" />
           <div className="wrap">
             <Rotulo variante="branco">Humanodontia</Rotulo>
+            <div className="humanodontia-conteudo">
+            <div className="humanodontia-citacoes">
             <figure className="citacao citacao-principal">
               <blockquote>“Humanodontia não é tendência. É uma realidade urgente.”</blockquote>
               <figcaption>— Dr. Paulo Vinícius Soares (PV)</figcaption>
             </figure>
             <figure className="citacao">
               <blockquote>“Humanodontia: muito além das técnicas e da tecnologia, cuida, trata e acolhe o ser humano.”</blockquote>
-              <figcaption>— Dra. Tânia Medrano Rotta, no livro <cite>Humanodontia – O poder da comunicação da odontologia</cite></figcaption>
+              <figcaption>— Dra. Tânia Medrano Rotta Oizumi, no livro <cite>Humanodontia – O poder da comunicação da odontologia</cite></figcaption>
             </figure>
+            </div>
+            <img className="humanodontia-livro" src="img/livro-humanodontia.webp" alt="Capa do livro Humanodontia, de Tânia Medrano Rotta Oizumi" width={800} height={999} loading="lazy" />
+            </div>
             <div className="pilares">
               <div className="pilar">
                 <h3>Experiência</h3>
@@ -350,9 +355,9 @@ function Index() {
               </div>
             </div>
             <p className="trat-nota">
-              Dúvida sobre qual é o seu caso?{" "}
+              Quer conversar sobre o que está incomodando ou o que você gostaria de melhorar no seu sorriso?{" "}
               <a className="link" href={WA_DUVIDA} {...NOVA_ABA}>
-                Fale com a clínica pelo WhatsApp
+                Fale com a equipe da Clean Dent pelo WhatsApp
               </a>
             </p>
           </div>

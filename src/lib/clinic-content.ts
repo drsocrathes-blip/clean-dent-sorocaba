@@ -3,14 +3,15 @@ export const ANO_FUNDACAO = 1983;
 export type Cuidado = { id: string; titulo: string; linha: string; texto: string };
 
 export const CUIDADOS: Cuidado[] = [
-  { id: "dentistica", titulo: "Dentística", linha: "Estética e saúde do sorriso", texto: "Clareamento dental com dessensibilização, para clarear sem sensibilidade, restaurações estéticas e o conjunto de tratamentos que harmonizam o sorriso: forma, cor e função." },
-  { id: "periodontia", titulo: "Periodontia", linha: "Saúde e estética da gengiva", texto: "Cirurgia plástica gengival para harmonizar o contorno do sorriso e tratamento de perdas ósseas, cuidando da gengiva e do osso que sustentam os dentes." },
-  { id: "ortodontia", titulo: "Ortodontia", linha: "Alinhamento dos dentes e da mordida", texto: "Corrige dentes tortos e o encaixe da mordida, o que ajuda na mastigação e na limpeza." },
-  { id: "implantodontia", titulo: "Implantodontia", linha: "Reposição de dentes perdidos", texto: "O implante substitui a raiz do dente perdido e recebe uma coroa por cima. Indicado após avaliação com exames." },
+  { id: "dentistica", titulo: "Dentística", linha: "Clareamento, facetas e restaurações", texto: "Do clareamento às facetas e aos laminados cerâmicos, planejamos o tratamento de acordo com o que você deseja melhorar no seu sorriso. Também restauramos dentes com cáries, fraturas ou desgastes, cuidando da forma e da função." },
+  { id: "periodontia", titulo: "Periodontia", linha: "Saúde e estética da gengiva", texto: "Cuidamos da gengiva e do osso que sustenta os dentes. A periodontia inclui o tratamento de sangramentos e inflamações e, quando indicado, cirurgias plásticas gengivais para tratar retrações ou remodelar o contorno da gengiva." },
+  { id: "ortodontia", titulo: "Ortodontia", linha: "Aparelhos e alinhadores para dentes e mordida", texto: "Avaliamos a posição dos dentes e como eles se encaixam ao morder. A partir disso, conversamos sobre as opções de tratamento, como aparelhos ortodônticos e alinhadores transparentes, considerando seu caso e sua rotina." },
+  { id: "implantodontia", titulo: "Implantodontia", linha: "Implantes e próteses para repor dentes", texto: "Planejamos a reposição de um ou mais dentes com implantes e próteses, considerando a saúde da gengiva, as condições do osso e o que você precisa para voltar a mastigar e sorrir com confiança." },
+  { id: "laser", titulo: "Laser na odontologia", linha: "Laserterapia e cirurgias a laser", texto: "Nossa equipe é qualificada para usar a fotobiomodulação no cuidado de feridas e lesões da boca, como aftas, e para auxiliar na recuperação dos tecidos. Também realizamos cirurgias com laser de diodo na gengiva e em outros tecidos moles da boca, conforme a indicação de cada caso." },
 ];
 
 export const OUTROS_CUIDADOS: Cuidado[] = [
-  { id: "estilo-de-vida", titulo: "Odontologia do estilo de vida", linha: "Saúde bucal ligada à rotina", texto: "Olha para a boca junto com os hábitos do dia a dia, como alimentação, sono e estresse, para prevenir problemas e manter os resultados." },
-  { id: "laudos", titulo: "Laudos odontológicos", linha: "Documentos técnicos", texto: "Laudos e pareceres sobre a saúde bucal do paciente, para fins clínicos, trabalhistas, de seguro ou judiciais." },
-  { id: "canabidiol", titulo: "Canabidiol na odontologia", linha: "Prescrição com acompanhamento", texto: "Avaliação e prescrição de canabidiol quando houver indicação clínica, com acompanhamento do dentista e conforme as normas da Anvisa." },
+  { id: "estilo-de-vida", titulo: "Odontologia do estilo de vida", linha: "O que acontece na sua rotina também importa na consulta", texto: "Sono, alimentação, estresse e medicamentos fazem parte da nossa conversa. Entender sua rotina ajuda a investigar queixas como boca seca, apertamento e sensibilidade e a planejar cuidados que façam sentido no seu dia a dia." },
+  { id: "laudos", titulo: "Laudos odontológicos", linha: "Laudos e pareceres para diferentes finalidades", texto: "Elaboramos documentos que registram os achados da avaliação odontológica e os esclarecem em linguagem acessível. Podem ser usados para fins clínicos, trabalhistas, de seguro ou judiciais, conforme a finalidade do pedido." },
+  { id: "canabidiol", titulo: "Canabidiol na odontologia", linha: "Avaliação e acompanhamento individualizado", texto: "Avaliamos seu histórico de saúde, os medicamentos que você usa e os objetivos do cuidado. Quando há indicação clínica, orientamos a prescrição de canabidiol e acompanhamos sua resposta ao tratamento, conforme as normas aplicáveis." },
 ];
