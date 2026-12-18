@@ -218,7 +218,7 @@ img.avatar{object-position:50% 22%}
 .equipamento-foto.tem-video{cursor:pointer}
 .equipamento-foto img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
 .equipamento-video-selo{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:8px;color:var(--branco);font:600 12px/1 var(--f-texto);text-shadow:0 1px 5px rgba(29,36,34,.7);pointer-events:none}
-.equipamento-video-icone{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--turquesa-prof);box-shadow:0 3px 10px rgba(29,36,34,.3)}
+.equipamento-video-icone{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--magenta);box-shadow:0 3px 10px rgba(29,36,34,.3)}
 .equipamento-video-icone svg{width:14px;height:14px;margin-left:2px}
 .equipamento-foto:hover img{opacity:.88}
 .equipamento h3{font-size:20px;overflow-wrap:anywhere}
