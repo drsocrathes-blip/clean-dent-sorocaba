@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { Minus, Plus } from "lucide-react";
+import { Minus, Play, Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useCartaoExpansivel } from "@/hooks/use-cartao-expansivel";
 
@@ -7,6 +7,7 @@ export type Equipamento = {
   src: string;
   alt: string;
   legenda: string;
+  videoId?: string;
   linha: string;
   texto: string;
 };
@@ -14,16 +15,23 @@ export type Equipamento = {
 export function EquipamentoCard({ equipamento, onAmpliar }: { equipamento: Equipamento; onAmpliar: () => void }) {
   const { aberto, propsCartao, propsControle } = useCartaoExpansivel();
   const painel = useId();
+  const temVideo = equipamento.videoId !== undefined;
 
   return (
     <article className={`equipamento${aberto ? " expandido" : ""}`} {...propsCartao}>
       <button
-        className="equipamento-foto"
+        className={`equipamento-foto${temVideo ? " tem-video" : ""}`}
         type="button"
-        aria-label={`Ampliar foto: ${equipamento.legenda}`}
+        aria-label={temVideo ? `Assistir vídeo: ${equipamento.legenda}` : `Ampliar foto: ${equipamento.legenda}`}
         onClick={(event) => { event.stopPropagation(); onAmpliar(); }}
       >
         <img src={equipamento.src} alt={equipamento.alt} loading="lazy" />
+        {temVideo && (
+          <span className="equipamento-video-selo">
+            <span className="equipamento-video-icone"><Play aria-hidden="true" fill="currentColor" /></span>
+            <span>Ver vídeo</span>
+          </span>
+        )}
       </button>
       <h3 id={`${painel}-titulo`}>{equipamento.legenda}</h3>
       <span className="simples">{equipamento.linha}</span>

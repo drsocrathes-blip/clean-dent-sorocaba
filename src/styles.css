@@ -160,6 +160,9 @@ img.avatar{object-position:50% 22%}
 .visor{position:fixed;inset:0;z-index:100;background:rgba(29,36,34,.94);display:grid;place-items:center;padding:24px}
 .visor figure{margin:0}
 .visor img{max-height:80vh;width:auto}
+.visor-video figure{display:flex;flex-direction:column;align-items:center;max-width:100%}
+.visor-video-player{width:min(47.8125vh,calc(100vw - 48px));aspect-ratio:9/16;max-height:85vh;overflow:hidden;background:var(--grafite)}
+.visor-video-player iframe{display:block;width:100%;height:100%;border:0}
 .visor p{color:var(--texto-claro);text-align:center;margin-top:14px;font-size:15px}
 .visor button{position:absolute;top:18px;right:18px;background:transparent;color:var(--creme);border:1px solid var(--texto-claro);width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer}
 .contato{background:var(--branco);border-top:1px solid var(--areia)}
@@ -211,8 +214,12 @@ img.avatar{object-position:50% 22%}
 .tecnologia{border-top:1px solid var(--areia)}
 .equipamentos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:64px}
 .equipamento{min-width:0;cursor:pointer;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:10px;align-items:start}
-.equipamento-foto{display:block;width:100%;aspect-ratio:4/5;padding:0;border:0;border-radius:0;overflow:hidden;background:var(--areia);cursor:zoom-in}
+.equipamento-foto{position:relative;display:block;width:100%;aspect-ratio:4/5;padding:0;border:0;border-radius:0;overflow:hidden;background:var(--areia);cursor:zoom-in}
+.equipamento-foto.tem-video{cursor:pointer}
 .equipamento-foto img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.equipamento-video-selo{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:8px;color:var(--branco);font:600 12px/1 var(--f-texto);text-shadow:0 1px 5px rgba(29,36,34,.7);pointer-events:none}
+.equipamento-video-icone{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--turquesa-prof);box-shadow:0 3px 10px rgba(29,36,34,.3)}
+.equipamento-video-icone svg{width:14px;height:14px;margin-left:2px}
 .equipamento-foto:hover img{opacity:.88}
 .equipamento h3{font-size:20px;overflow-wrap:anywhere}
 .equipamento .simples{font-size:15px;font-weight:600;color:var(--turquesa-prof);line-height:1.45}

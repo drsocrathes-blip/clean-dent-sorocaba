@@ -2,7 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { Rotulo, Simbolo } from "@/components/Simbolo";
 import { CuidadoCard } from "@/components/CuidadoCard";
-import { EquipamentoCard } from "@/components/EquipamentoCard";
+import { EquipamentoCard, type Equipamento } from "@/components/EquipamentoCard";
+import { VisorEquipamento } from "@/components/VisorEquipamento";
 import { HeroVideo, HERO_VIDEO_CAPA } from "@/components/HeroVideo";
 import { ANO_FUNDACAO, CUIDADOS, OUTROS_CUIDADOS } from "@/lib/clinic-content";
 
@@ -46,6 +47,7 @@ const EQUIPAMENTOS = [
     src: "img/tec-scanner-intraoral.webp",
     alt: "Dentista usando o scanner intraoral, com a imagem 3D dos dentes no notebook",
     legenda: "Scanner intraoral",
+    videoId: "znZwpuyMSRo",
     linha: "Moldagem digital, sem massa",
     texto: "Um scanner registra os dentes em 3D e mostra a imagem na tela na hora. Dispensa a massa de moldagem e deixa o planejamento mais preciso.",
   },
@@ -53,6 +55,7 @@ const EQUIPAMENTOS = [
     src: "img/tec-camera-intraoral.webp",
     alt: "Monitor no consultório mostrando os dentes da paciente ampliados pela câmera intraoral",
     legenda: "Câmera intraoral",
+    videoId: "0niKwnOv6R8",
     linha: "Você vê o que o dentista vê",
     texto: "Uma pequena câmera mostra seus dentes ampliados no monitor durante a consulta. Fica mais fácil entender o diagnóstico e acompanhar cada etapa do tratamento.",
   },
@@ -60,6 +63,7 @@ const EQUIPAMENTOS = [
     src: "img/tec-ultrassom-piezo.webp",
     alt: "Aparelho de ultrassom piezoelétrico com tela touch e caneta na mão do dentista",
     legenda: "Ultrassom piezoelétrico",
+    videoId: "Vr10Rg1otcw",
     linha: "Precisão com delicadeza",
     texto: "Vibração de alta precisão usada na limpeza da gengiva, em tratamentos de canal e em pequenas cirurgias, preservando os tecidos ao redor.",
   },
@@ -74,6 +78,7 @@ const EQUIPAMENTOS = [
     src: "img/tec-laser-terapeutico.webp",
     alt: "Laser terapêutico rosa com a ponteira acesa",
     legenda: "Laser terapêutico",
+    videoId: "vXiImYeUI5g",
     linha: "Apoio no conforto e na recuperação",
     texto: "Luz de baixa potência usada como apoio para reduzir dor e inflamação e ajudar na cicatrização.",
   },
@@ -81,6 +86,7 @@ const EQUIPAMENTOS = [
     src: "img/tec-laser-cluster.webp",
     alt: "Laser em cluster na mão do dentista, com a luz acesa",
     legenda: "Laser em cluster",
+    videoId: "DfzRQ5SIQ6M",
     linha: "Aplicação em áreas maiores",
     texto: "Aplica a luz em uma área maior de uma só vez, útil em dores musculares, na articulação da mandíbula (ATM) e após procedimentos.",
   },
@@ -117,7 +123,7 @@ function Index() {
   const [aberto, setAberto] = useState(false);
   const [rolou, setRolou] = useState(false);
   const [ativo, setAtivo] = useState<string | null>(null);
-  const [foto, setFoto] = useState<{ src: string; alt: string; legenda: string } | null>(null);
+  const [foto, setFoto] = useState<Equipamento | null>(null);
   const [copiado, setCopiado] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -567,23 +573,7 @@ function Index() {
       </a>
 
       {fotoAtual && (
-        <div
-          className="visor"
-          role="dialog"
-          aria-modal="true"
-          aria-label={fotoAtual.legenda}
-          onClick={(e) => {
-            if (e.target === e.currentTarget) setFoto(null);
-          }}
-        >
-          <button type="button" aria-label="Fechar" onClick={() => setFoto(null)} autoFocus>
-            ×
-          </button>
-          <figure onClick={(e) => e.target === e.currentTarget && setFoto(null)}>
-            <img src={fotoAtual.src} alt={fotoAtual.alt} />
-            <p>{fotoAtual.legenda}</p>
-          </figure>
-        </div>
+        <VisorEquipamento equipamento={fotoAtual} onFechar={() => setFoto(null)} />
       )}
     </>
   );
